@@ -26,7 +26,7 @@
 
 | | |
 | :--- | :--- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,c,js,go&perline=8" /> |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,c,js&perline=8" /> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,nextjs&perline=8" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,threejs&perline=8" /> |
 | **AI & ML** | <img src="https://skillicons.dev/icons?i=sklearn&perline=8" /> |
