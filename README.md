@@ -29,8 +29,8 @@
 | **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,c,js&perline=8" /> |
 | **Backend & APIs** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,nextjs&perline=8" /> |
 | **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,threejs&perline=8" /> |
-| **AI & ML** | <img src="https://skillicons.dev/icons?i=sklearn&perline=8" /> |
-| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,firebase,azure&perline=8" /> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=sklearn" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="46" height="46" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="46" height="46" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="46" height="46" /> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="46" height="46" /> |
+| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,azure&perline=8" /> |
 | **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,linux&perline=8" /> |
 
 <br/>
