@@ -43,7 +43,7 @@
 <br/>
 
 
-**Certified** · `Oracle OCI '24` `Oracle GenAI Pro` `Oracle APEX Dev` `Cisco C++` `Cisco Python` `Red Hat Linux`
+**Certified** · `IBM AI Fundamentals` `IBM Generative AI` `Cisco C++` `Cisco Python` `Red Hat Linux`
 
 **Foundations** · `DSA` `OOP` `DBMS` `SQL` `Machine Learning` `Deep Learning`
 
