@@ -20,7 +20,6 @@
 <br/>
 
 <!-- Tech Stack -->
-<!-- Tech Stack -->
 <h3 align="center">Stack</h3>
 
 <div align="center">
@@ -44,11 +43,6 @@
 </div>
 
 <br/>
-
-<!-- GitHub Stats -->
-<div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=vishvansh014-cpu&theme=tokyonight&hide_border=true" />
-</div>
 
 <!-- GitHub Stats -->
 <div align="center">
