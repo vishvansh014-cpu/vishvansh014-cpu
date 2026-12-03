@@ -20,12 +20,35 @@
 <br/>
 
 <!-- Tech Stack -->
+<!-- Tech Stack -->
 <h3 align="center">Stack</h3>
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,react,nodejs,git,github,vscode" />
+
+| | |
+| :--- | :--- |
+| **Languages** | <img src="https://skillicons.dev/icons?i=py,cpp,c,js,go&perline=8" /> |
+| **Backend & APIs** | <img src="https://skillicons.dev/icons?i=django,fastapi,flask,nodejs,express,nextjs&perline=8" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,html,css,tailwind,threejs&perline=8" /> |
+| **AI & ML** | <img src="https://skillicons.dev/icons?i=sklearn&perline=8" /> |
+| **Data & Cloud** | <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,sqlite,firebase,azure&perline=8" /> |
+| **Tooling** | <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vercel,linux&perline=8" /> |
+
+<br/>
+
+
+**Certified** · `Oracle OCI '24` `Oracle GenAI Pro` `Oracle APEX Dev` `Cisco C++` `Cisco Python` `Red Hat Linux`
+
+**Foundations** · `DSA` `OOP` `DBMS` `SQL` `Machine Learning` `Deep Learning`
+
 </div>
 
 <br/>
+
+<!-- GitHub Stats -->
+<div align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=vishvansh014-cpu&theme=tokyonight&hide_border=true" />
+</div>
 
 <!-- GitHub Stats -->
 <div align="center">
