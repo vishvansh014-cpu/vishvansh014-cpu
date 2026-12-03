@@ -18,7 +18,14 @@
 </div>
 
 <br/>
+<!-- Portfolio & Featured Work -->
+<h3 align="center">Portfolio & Featured Work</h3>
 
+<div align="center">
+  <a href="https://new-port-mu-blush.vercel.app/"><b>My portfolio</b></a>
+</div>
+
+<br/>
 <!-- Tech Stack -->
 <h3 align="center">Stack</h3>
 
