@@ -1,16 +1,34 @@
-## Hi there 👋
+<!-- Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:2f80ed&height=180&section=header&text=Vansh_Vishwakarma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
+</div>
 
-<!--
-**vishvansh014-cpu/vishvansh014-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<!-- Typing Subtitle -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Competitive+Programmer;Open+Source+Enthusiast" alt="Typing SVG" />
+  </a>
+</div>
 
-Here are some ideas to get you started:
+<!-- Social Badges -->
+<div align="center">
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://leetcode.com/YOUR_LEETCODE"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+  <a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+<!-- Tech Stack -->
+<h3 align="center">Stack</h3>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=c,cpp,py,js,html,css,react,nodejs,git,github,vscode" />
+</div>
+
+<br/>
+
+<!-- GitHub Stats -->
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=vishvansh014-cpu&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://streak-stats.demolab.com?user=vishvansh014-cpu&theme=tokyonight&hide_border=true" />
+</div>
